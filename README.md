@@ -24,8 +24,6 @@ connect results across groups.
 The ledger is a repository of its own. The code repositories your experiments run from sit
 next to it, in the same folder.
 
-### Option A: copy this template
-
 1. On GitHub, click **Use this template** and create a new repository; it can be private.
    Elsewhere (GitLab, for example), create an empty repository and run:
 
@@ -41,19 +39,11 @@ next to it, in the same folder.
    ```
 
 2. Delete the example groups, the folders `experiments/2026-12-*`, and their two lines in
-   [`experiments/README.md`](experiments/README.md). They are fictional. Delete
-   [`PROMPT.md`](PROMPT.md) too; it is only for option B.
+   [`experiments/README.md`](experiments/README.md). They are fictional.
 3. Rewrite this README for your team: say what the repository is for, keep Workflow, Layout
    and Rules in short, and remove the parts about the template (Start, the paragraph on the
    example groups, Origin).
 4. Start your first group (see [Workflow](#workflow)).
-
-### Option B: let your coding agent set it up
-
-Paste the prompt in [`PROMPT.md`](PROMPT.md) into a coding agent (Claude Code, Codex, Cursor,
-...) running in an empty folder or a repository that will hold only the ledger. It reads this
-template, asks you about your setup and writes the files for your project. Review what it wrote
-before you commit.
 
 ## Workflow
 

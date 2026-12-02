@@ -38,12 +38,9 @@ next to it, in the same folder.
    git push -u origin main
    ```
 
-2. Delete the example groups, the folders `experiments/2026-12-*`, and their two lines in
-   [`experiments/README.md`](experiments/README.md). They are fictional.
-3. Rewrite this README for your team: say what the repository is for, keep Workflow, Layout
-   and Rules in short, and remove the parts about the template (Start, the paragraph on the
-   example groups, Origin).
-4. Start your first group (see [Workflow](#workflow)).
+2. Rewrite this README for your team: say what the repository is for, keep Workflow, Layout
+   and Rules in short, and remove the parts about the template (Start, Origin).
+3. Start your first group (see [Workflow](#workflow)).
 
 ## Workflow
 
@@ -52,6 +49,8 @@ next to it, in the same folder.
    It reads the related groups, commits and pins the configuration, takes the next free number
    and fills in [`templates/experiment.md`](templates/experiment.md): the Question and the
    Reproduce section (Checkout and Launch).
+   A new group starts from [`templates/group-README.md`](templates/group-README.md), with the
+   base configuration its experiments share.
 2. **Check and launch.** Read the file. Launch the command written in it, or ask the agent to.
 3. **Record.** Add the run IDs to Retrieve, then the Results and the Conclusion. Update the row
    in the group's index.
@@ -73,10 +72,6 @@ experiments/
     README.md                     scope, base configuration, index of experiments
     001_<short_description>.md    one file per experiment
 ```
-
-The two example groups, [reindeer formation](experiments/2026-12-reindeer-formation/README.md)
-and [sleigh aerodynamics](experiments/2026-12-sleigh-aerodynamics/README.md), show the files
-filled in.
 
 ## Rules in short
 

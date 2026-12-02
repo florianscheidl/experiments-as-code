@@ -39,7 +39,7 @@ next to it, in the same folder.
    ```
 
 2. Rewrite this README for your team: say what the repository is for, keep Workflow, Layout
-   and Rules in short, and remove the parts about the template (Start, Origin).
+   and Rules in short, and remove the Start section, which is about the template.
 3. Start your first group (see [Workflow](#workflow)).
 
 ## Workflow
@@ -85,9 +85,3 @@ The full rules are in [`AGENTS.md`](AGENTS.md).
 - Write for a colleague who hasn't seen your chat.
 - Small plots go next to the note in `img/`; large outputs stay where they are, referenced by
   path.
-
-## Origin
-
-Distilled from the experiments repository of the
-[WeatherGenerator](https://github.com/ecmwf/WeatherGenerator) project, where people and coding
-agents record their experiments this way.

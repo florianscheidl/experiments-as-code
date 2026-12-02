@@ -97,16 +97,13 @@ experiments here. People and other agents will rely on what you write, often mon
 
 ## Images and large files
 
-- Small plots (PNG, under about 1 MB) go into an `img/` folder next to the note and are
-  linked with a relative path and a real description:
-  `![Validation loss of run a1b2 against the baseline](img/loss.png)`.
 - Data, checkpoints, logs and other large outputs stay where the run wrote them. The note
   gives the path, the size and, for files others will rely on, a checksum
   (`sha256sum <file>`).
+- Large files should go in a separate object store or similar.
 
 ## Git in this repository
 
 - Work on a branch, for example `notes/<topic>`.
 - Don't commit or push in this repository, and don't open a merge or pull request, unless the
-  person you work for asks. (Committing configuration in the code repositories is part of
-  planning; see above.)
+  person you work for gives you permission. (Committing configuration in the code repositories is part of planning; see above.)

@@ -1,45 +1,18 @@
 # Experiments as code
 
-A git repository as the shared ledger of a team's experiments. Every experiment is one
-markdown file: the question, the pinned commits, the exact configuration and launch command,
-where the outputs are, the results and the conclusion. People and coding agents read, write
+A git repository as the shared ledger of a team's experiments. People and coding agents read, write
 and review these files like code.
-
-## Why
-
-Experiment tracking is often scattered across notebooks, chats, terminals and people's heads.
-Then:
-
-- results and the exact configurations behind them get lost, and runs can't be reproduced;
-- unintended experiments go unnoticed, and analyses rest on wrong facts;
-- nobody has an overview, so people miss each other's results and repeat experiments.
-
-Keeping experiments as files in git helps with all three. Every run has a self-contained,
-reviewable record that anyone can reproduce from. Coding agents can follow the same rules: they
-write the checkout and launch blocks, read the other experiments before planning a new one, and
-connect results across groups.
 
 ## Start
 
-The ledger is a repository of its own. The code repositories your experiments run from sit
-next to it, in the same folder.
+We recommend to keep this repository separate from the one you run code experiments from to avoid commit interference.
 
-1. On GitHub, click **Use this template** and create a new repository; it can be private.
-   Elsewhere (GitLab, for example), create an empty repository and run:
+1. Clone the repo:
 
    ```bash
    git clone https://github.com/florianscheidl/experiments-as-code.git my-experiments
-   cd my-experiments
-   rm -rf .git
-   git init -b main
-   git add -A
-   git commit -m "Start the experiments ledger"
-   git remote add origin <URL of your new repository>
-   git push -u origin main
    ```
-
-2. Rewrite this README for your team: say what the repository is for, keep Workflow, Layout
-   and Rules in short, and remove the Start section, which is about the template.
+2. Rewrite this README for your team.
 3. Start your first group (see [Workflow](#workflow)).
 
 ## Workflow
@@ -52,12 +25,10 @@ next to it, in the same folder.
    A new group starts from [`templates/group-README.md`](templates/group-README.md), with the
    base configuration its experiments share.
 2. **Check and launch.** Read the file. Launch the command written in it, or ask the agent to.
-3. **Record.** Add the run IDs to Retrieve, then the Results and the Conclusion. Update the row
-   in the group's index.
-4. **Share.** Commit on a branch and open a merge or pull request, so others can review the
+3. **Record.** Add the run IDs to Retrieve.
+4. **Analysis.** Add tooling that extracts and digests results. Write conclusions about the experiments.
+5. **Share.** Commit on a branch and open a merge or pull request, so others can review the
    record like code.
-
-You can do every step by hand; the agent only saves typing and catches omissions.
 
 ## Layout
 
@@ -75,13 +46,11 @@ experiments/
 
 ## Rules in short
 
-The full rules are in [`AGENTS.md`](AGENTS.md).
+The full rules are in [`AGENTS.md`](AGENTS.md). Adapt to your needs. Here's a summary of the current rules.
 
 - One file per experiment. Failed runs stay, marked `failed` with a reason.
 - Commit and push the configuration before launching. Pin full commit hashes, fetched by
   repository URL and checked with `git rev-parse HEAD`.
 - The launch command in the file is the command that ran.
-- Before planning, read the related groups and cite what they found.
+- Before planning, read the experiments from related groups and connect results.
 - Write for a colleague who hasn't seen your chat.
-- Small plots go next to the note in `img/`; large outputs stay where they are, referenced by
-  path.
